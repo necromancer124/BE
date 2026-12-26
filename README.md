@@ -1,7 +1,7 @@
 # 🐻 Bear Audio Limiter
 A "True Volume" per-app audio limiter for Windows that prevents sudden loud spikes from ruining your hearing or your speakers.
 
-[![Discord](https://img.shields.io/badge/Discord-Necromancer%20Tools-5865F2?logo=discord&logoColor=white)](https://discord.gg/TmGy8BazWz)
+[![Discord](https://img.shields.io/badge/Discord-Necromancer%20Tools-5865F2?logo=discord&logoColor=white)](https://discord.gg/wGTPQTq8QD)
 
 ## 🚀 Overview
 Bear Audio Limiter calculates the real output volume by multiplying the **Peak Volume x App Volume x Master Volume**. If any application exceeds a defined threshold, Bear instantly lowers its volume or mutes it, then gradually restores it once the audio is safe.
